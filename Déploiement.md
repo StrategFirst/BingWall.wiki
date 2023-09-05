@@ -6,7 +6,7 @@ Le résultat est enregistrer dans des artefacts, qui sont utilisés pour génér
  - Résultat : [Github Page](https://strategfirst.github.io/BingWall/)
 
 
-# Local side
+# Déploiement Local
 Pour déployer chez vous la solution assurez-vous d'avoir les dépendances suivantes :
 | Dépendances    | version |
 |----------------|---------|
