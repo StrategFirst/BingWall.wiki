@@ -16,5 +16,5 @@ Pour déployer chez vous la solution assurez-vous d'avoir les dépendances suiva
 Une fois le projet télécharger, adaptez le `docker-compose.yml` à vos besoin local, notamment au niveau du port d'exposition du site web.
 Vous pouvez lancer le projet :
 ```bash
-docker-compose up -d
+IDU=$(id -u) IDG=$(id -g) docker-compose up -d
 ```
